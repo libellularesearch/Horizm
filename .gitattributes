@@ -1,0 +1,2 @@
+# Preserve the exact frozen JSON bytes on Windows checkouts.
+*.json text eol=lf

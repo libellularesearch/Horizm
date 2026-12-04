@@ -1,0 +1,32 @@
+﻿[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "horizm"
+version = "0.1.0"
+description = "Zero-dependency deterministic artifact sealing, static verification, and trusted QA runner for reproducible science."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "nosehnahdenah"}]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["reproducibility", "science", "verification", "sha256", "audit", "qa"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Security",
+]
+
+[project.scripts]
+horizm = "horizm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

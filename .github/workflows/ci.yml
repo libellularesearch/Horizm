@@ -1,0 +1,31 @@
+﻿name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Build wheel
+        run: python -m pip wheel --no-deps . -w dist
+      - name: Install wheel
+        run: python -c "import sys, subprocess; from pathlib import Path; subprocess.check_call([sys.executable, '-m', 'pip', 'install', '--no-deps', str(next(Path('dist').glob('*.whl')))])"
+      - name: Run stdlib unittest suite
+        run: python -m unittest discover -s tests -v
+      - name: Run CLI end-to-end example
+        run: |
+          horizm seal examples/reproducible_experiment out/ci_demo --qa-script qa_verify.py
+          horizm verify out/ci_demo
+          horizm run-qa out/ci_demo --timeout 15

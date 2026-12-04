@@ -1,0 +1,14 @@
+﻿cff-version: 1.2.0
+message: "If you use this software, please cite it using the following metadata."
+title: Horizm
+type: software
+authors:
+  - alias: "nosehnahdenah"
+    name: "nosehnahdenah"
+version: 0.1.0
+license: MIT
+abstract: "Deterministic sealing and static integrity verification of research artifacts, with trusted QA execution."
+keywords:
+  - reproducible research
+  - research software
+  - data integrity
