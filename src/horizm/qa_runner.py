@@ -1,4 +1,4 @@
-﻿"""Trusted QA runner with pre/post integrity checks; not a sandbox."""
+"""Trusted QA runner with pre/post integrity checks; not a sandbox."""
 
 from __future__ import annotations
 

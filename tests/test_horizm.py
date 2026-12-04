@@ -1,4 +1,4 @@
-﻿"""Unit and adversarial tests for horizm (stdlib unittest, zero dependencies)."""
+"""Unit and adversarial tests for horizm (stdlib unittest, zero dependencies)."""
 
 from __future__ import annotations
 

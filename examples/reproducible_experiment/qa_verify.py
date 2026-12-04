@@ -1,4 +1,4 @@
-﻿"""Reproduce the frozen synthetic result and check independent expected values."""
+"""Reproduce the frozen synthetic result and check independent expected values."""
 import csv
 import json
 import subprocess

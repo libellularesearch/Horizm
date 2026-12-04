@@ -1,4 +1,4 @@
-﻿"""Atomic deterministic bundle sealing with canonical manifest and receipt."""
+"""Atomic deterministic bundle sealing with canonical manifest and receipt."""
 
 from __future__ import annotations
 

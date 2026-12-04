@@ -1,4 +1,4 @@
-﻿"""Command-line interface for horizm."""
+"""Command-line interface for horizm."""
 
 from __future__ import annotations
 

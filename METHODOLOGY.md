@@ -1,4 +1,4 @@
-﻿# Reproducible Science Methodology & Roadmap
+# Reproducible Science Methodology & Roadmap
 
 This repository is built around a simple premise: **before trusting any result—especially in AI-assisted research—you must make self-deception mechanically hard.**
 

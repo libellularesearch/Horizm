@@ -1,4 +1,4 @@
-﻿# Security and trust model
+# Security and trust model
 
 ## Scope
 

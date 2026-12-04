@@ -1,4 +1,4 @@
-﻿"""horizm: Deterministic artifact sealing, static verification, and trusted QA."""
+"""horizm: Deterministic artifact sealing, static verification, and trusted QA."""
 
 from .qa_runner import QAResult, run_verified_qa
 from .sealer import SealError, seal_bundle

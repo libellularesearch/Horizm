@@ -1,4 +1,4 @@
-﻿# Horizm — guía en español
+# Horizm — guía en español
 
 Herramienta Python de sellado de artefactos de investigación, verificación estática y ejecución de QA de confianza, sin dependencias externas de ejecución. Python 3.10+; la construcción requiere setuptools >=68.
 

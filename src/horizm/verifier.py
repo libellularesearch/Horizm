@@ -1,4 +1,4 @@
-﻿"""100% static verification of sealed bundles (executes nothing)."""
+"""100% static verification of sealed bundles (executes nothing)."""
 
 from __future__ import annotations
 

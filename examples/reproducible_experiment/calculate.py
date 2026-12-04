@@ -1,4 +1,4 @@
-﻿"""Deterministic toy calculation; emit result bytes to stdout, no file writes."""
+"""Deterministic toy calculation; emit result bytes to stdout, no file writes."""
 import csv
 import datetime
 import decimal

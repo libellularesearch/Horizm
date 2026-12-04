@@ -1,4 +1,4 @@
-﻿"""Focused negative controls from REVISION_HORIZM_R01 (no external data)."""
+"""Focused negative controls from REVISION_HORIZM_R01 (no external data)."""
 from __future__ import annotations
 
 import contextlib

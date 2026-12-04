@@ -1,4 +1,4 @@
-﻿"""Canonical JSON serialization, strict parsing, hashing, and path safety."""
+"""Canonical JSON serialization, strict parsing, hashing, and path safety."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-﻿# Horizm
+# Horizm
 
 **A lightweight, zero-runtime-dependency Python toolkit for sealing research artifacts, verifying bundle integrity, and running trusted QA scripts.**
 
